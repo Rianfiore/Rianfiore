@@ -23,11 +23,6 @@ Monta provas no estilo ENEM e corrige cartões-resposta automaticamente. Criei d
 **Fluxo com IA**
 Mantenho o plugin interno de Claude Code usado pelo time: Spec-Driven Development com skills de PRD, SPEC, implementação, QA e revisão de MR, integrado por MCP a GitLab, Linear, Figma e Slack.
 
-## Projetos abertos
-
-- [rl-coach](https://github.com/Rianfiore/rl-coach): agente para Claude Code que treina mecânicas de Rocket League, analisando vídeo quadro a quadro com ffmpeg e lendo replays.
-- [emr-svg-converter](https://github.com/Rianfiore/emr-svg-converter): converte SVG em componente React com as cores trocadas pelos tokens do design system.
-
 ## Stack
 
 **Front-end:** React · Next.js · Vue 3 · TanStack Query · Tailwind CSS · Storybook
